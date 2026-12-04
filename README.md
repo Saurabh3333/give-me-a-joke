@@ -1,5 +1,10 @@
 # give-me-a-joke
 
+[![npm version](https://img.shields.io/npm/v/give-me-a-joke.svg)](https://www.npmjs.com/package/give-me-a-joke)
+[![npm downloads](https://img.shields.io/npm/dm/give-me-a-joke.svg)](https://www.npmjs.com/package/give-me-a-joke)
+[![license](https://img.shields.io/npm/l/give-me-a-joke.svg)](LICENSE)
+![maintained](https://img.shields.io/badge/maintained-yes-brightgreen.svg)
+
 > A npm-module for random and customized jokes.
 
 ## Install
